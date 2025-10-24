@@ -1,0 +1,302 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgb(0, 0, 0);
+  gap: 30px;
+  position: relative;
+}
+
+.main_box1 {
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+  height: 528px;
+  border-radius: 16px;
+  background-color: azure;
+  gap: 30px;
+}
+
+.main_box2 {
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+  height: 528px;
+  border-radius: 16px;
+  background-color: azure;
+  gap: 30px;
+}
+
+.main_box3 {
+  display: flex;
+  flex-direction: column;
+  width: 360px;
+  height: 528px;
+  border-radius: 16px;
+  background-color: azure;
+  gap: 30px;
+}
+
+.div1 {
+  display: flex;
+  align-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  background-color: azure;
+  position: absolute;
+  top: 160px;
+  left: 470px;
+}
+
+.pizza1 {
+  width: 360px;
+  height: 216px;
+}
+
+.foto1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 18px;
+  height: 18px;
+  margin-left: 7px;
+}
+
+.div2 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.name {
+  font-size: 24px;
+}
+
+.name1 {
+  display: flex;
+  margin-left: 30px;
+}
+
+.foto2 {
+  display: flex;
+  margin-right: 20px;
+  gap: 10px;
+}
+
+.text1 {
+  display: flex;
+  margin-left: 30px;
+}
+
+.title1 {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.buy {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 20px;
+}
+
+.sell {
+  font-size: 28px;
+  display: inline;
+}
+
+.sell1 {
+  font-size: 20px;
+  text-decoration: line-through;
+  color: brown;
+  display: inline;
+}
+
+.open {
+  display: flex;
+}
+
+.button1 {
+  width: 114px;
+  height: 44px;
+  border-radius: 4px;
+  background-color: rgba(46, 204, 113, 1);
+  color: rgba(255, 255, 255, 1);
+  border: solid rgba(255, 255, 255, 1);
+  margin-right: 10px;
+}
+
+.pasta {
+  width: 360px;
+  height: 216px;
+}
+
+.pasta3 {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  background-color: aliceblue;
+  position: absolute;
+  top: 160px;
+  right: 580px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pasta2 {
+  width: 18px;
+  height: 18px;
+}
+
+.text2 {
+  display: flex;
+  display: inline;
+}
+
+.title3 {
+  font-size: 24px;
+  padding-left: 26px;
+}
+.conteiner {
+  display: flex;
+  justify-content: space-between;
+}
+.fotodiv {
+  display: flex;
+  margin-right: 20px;
+  gap: 5px;
+}
+
+.text_div1 {
+  display: flex;
+  margin-left: 27px;
+}
+
+.conteiner2 {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.buy1 {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 15px;
+}
+
+.sell3 {
+  font-size: 28px;
+  display: inline;
+}
+
+.sell2 {
+  font-size: 20px;
+  display: inline;
+  text-decoration: line-through;
+  color: brown;
+}
+
+.open1 {
+  display: flex;
+}
+
+.button2 {
+  width: 114px;
+  height: 44px;
+  border-radius: 4px;
+  background-color: rgba(46, 204, 113, 1);
+  color: rgba(255, 255, 255, 1);
+  border: solid rgba(46, 204, 113, 1);
+  margin-right: 10px;
+}
+
+.cake {
+  width: 360px;
+  height: 216px;
+}
+
+.cake1 {
+  width: 32px;
+  height: 32px;
+  border-radius: 100%;
+  background-color: aliceblue;
+  position: absolute;
+  top: 10pc;
+  right: 190px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.conteiner3 {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 20px;
+}
+
+.title5 {
+  font-size: 24px;
+  display: inline;
+}
+
+.test {
+  display: flex;
+  padding-right: 20px;
+}
+
+.text5 {
+  display: flex;
+  margin-left: 20px;
+}
+
+.text6 {
+  font-size: 16px;
+}
+
+.main_box5 {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.buy3 {
+  display: flex;
+}
+.buy4 {
+  font-size: 28px;
+}
+
+.buy6 {
+  font-size: 20px;
+  text-decoration: line-through;
+  color: brown;
+}
+
+.open3 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.open4 {
+  width: 114px;
+  height: 44px;
+  border-radius: 4px;
+  background-color: rgba(46, 204, 113, 1);
+  color: rgba(255, 255, 255, 1);
+  border: solid rgba(46, 204, 113, 1);
+  margin-right: 10px;
+}
+
+.buy3 {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 20px;
+}
